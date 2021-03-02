@@ -31,30 +31,3 @@
 # ------------------
 ```
 
-# Git-Flow  
-> Gitflow Workflow 모델에서 relase, hotfix제외하고 사용 
-
-* master : 가장 최근의 실행가능한 상태
-* develop : 실행가능한 상태를 만든다
-* feature : 신규 기능을 위한 브랜치
-
-현재 develop 브랜치가 default로 되어있습니다. 작업 순서는 아래를 참고해주세요. 
-```
-1. git checkout -b [브랜치명] develop 명령어를 쳐서, develop에서 feature 브랜치를 만든다. 
-2. feature 브랜치로 넘어가서 작업한다. 
-3. feature 브랜치에서 commit한다. 
-4. git push -u origin [브랜치명]으로 feature 브랜치를 리모트 저장소로 push
-5. github 레포에서 [브랜치명]으로 들어온 후, feature -> develop으로 pull request를 보낸다.
-6. develop에서 merge 한다. 1부터 다시 반복.
-7. (개발 완료시) develop -> master로 Pull request 보낸다.
-8. (개발 완료시) master에서 merge 한다. 
-```
-
-# issue & commit 
-> issue와 commit을 연결해서 작업 틀을 잡습니다. 작업 순서는 아래와 같습니다. 
-```
-1. 새로 작업하기 전 issue에 해야할 일을 적는다. 
-2. 발급받은 issue Number를 확인한다.
-3. feature branch 만들때 해당 issue number를 활용한다. 
-4. 한 issue가 완성되면, commit할 때 **close #issue-number** 을 추가로 적어 issue를 close한다. 
-```
